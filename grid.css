@@ -1,0 +1,55 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+
+.search{
+    height: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.main{
+    flex: 1;
+    display: flex;
+    gap: 12px;
+}
+
+.products{
+    flex: 3;
+}
+
+.sidebar{
+    flex: 1;
+    background-color: lightgray;
+}
+
+
+
+
+.products{
+    display: grid;
+    grid-template-columns: 1fr ;
+    gap: 8px;
+}
+
+@media(min-width:560px){
+    .products{
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media(min-width:768px){
+    .products{
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+}

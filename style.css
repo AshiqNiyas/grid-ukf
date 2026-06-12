@@ -1,0 +1,107 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 30px;
+    background-color: rgb(39, 39, 39);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+
+.links a{
+    text-decoration: none;
+    color: white;
+}
+
+.links{
+    display: flex;
+    gap: 12px;
+}
+
+.brand{
+    color: white;
+}
+
+.red{
+    color: red;
+}
+
+.contactbtn button{
+    padding: 5px 10px;
+    border-radius: 6px;
+}
+
+.main{
+    display: flex;
+    flex: 1;
+    padding: 30px;
+}
+
+.intro{
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.intro div{
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.profile{
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.profile img{
+    width: 100%;
+}
+
+.imgcontainer{
+    width: 50%;
+    border-radius: 50%;
+    overflow: hidden;
+}
+
+.hire{
+    background-color: rgb(75, 75, 75);
+    color: white;
+    font-size: large;
+    border: none;
+    border-radius: 4px;
+    padding: 4px 0;
+    cursor: pointer;
+}
+
+.exp{
+    background-color: red;
+    color: white;
+    font-size: large;
+    border: none;
+    border-radius: 4px;
+    padding: 4px 0;
+    cursor: pointer;
+}
+
+
+    
+
+
